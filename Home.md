@@ -1,3 +1,6 @@
+
+![image](https://github.com/zoushibo123/test_tool/assets/102923181/177060d9-434e-4bed-99e9-6c11510a1f65)
+
 ### 背景
 * 日常测试工作中，经常需要杀端重启，清理app数据，很麻烦。
 
